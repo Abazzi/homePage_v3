@@ -149,9 +149,14 @@
         "url": "https://letterboxd.com"
       },
       {
-        "name": "moxfield",
+        "name": "cardbattlelab",
         "group": "1",
-        "url": "https://moxfield.com"
+        "url": "https://cardbattlelab.com"
+      },
+      {
+        "name": "exburst",
+        "group": "1",
+        "url": "https://exburst.dev/gundam/"
       }
     ],
     "media": [
