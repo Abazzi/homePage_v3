@@ -80,7 +80,7 @@
       {
         "name": "paul's notes",
         "group": "0",
-        "url": "https://tutorial.math.lamar.edu/"
+        "url": "https://tutorial.math.lamar.edu"
       },
       {
         "name": "khan acadamy",
@@ -149,9 +149,14 @@
         "url": "https://letterboxd.com"
       },
       {
-        "name": "moxfield",
+        "name": "cardbattlelab",
         "group": "1",
-        "url": "https://moxfield.com"
+        "url": "https://cardbattlelab.com"
+      },
+      {
+        "name": "exburst",
+        "group": "1",
+        "url": "https://exburst.dev/gundam/"
       }
     ],
     "media": [
